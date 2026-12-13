@@ -1,0 +1,20 @@
+{
+  "state": "independently_checked",
+  "policy_cells": 720,
+  "native_numpy_gcn_controls": 192,
+  "gcn_parity_max_abs": 1.3270367271722705e-07,
+  "primary_calibrated_minus_point40_loss": -0.06443956163194443,
+  "paired_device_cluster_95_ci": [
+    -0.12615966796874997,
+    -0.01373291015625
+  ],
+  "device_differences": {
+    "titan_rtx_256": -0.058512369791666664,
+    "gold_6226": -0.037312825520833336,
+    "fpga": -0.0126953125,
+    "pixel2": 0.0194091796875,
+    "raspi4": -0.1033935546875,
+    "eyeriss": -0.19413248697916666
+  },
+  "scope": "released6device benchmark; no new hardware timing or full NASFLAT/HELP reproduction"
+}

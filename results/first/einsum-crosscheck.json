@@ -1,0 +1,7 @@
+{
+  "native_gcn_controls": 192,
+  "max_abs_error": 1.3270367271722705e-07,
+  "backend": "numpy einsum optimize=False, no matmul or BLAS",
+  "passed": true,
+  "reason": "additional arithmetic confirmation after macOS matmul warnings; no changed study outputs"
+}
