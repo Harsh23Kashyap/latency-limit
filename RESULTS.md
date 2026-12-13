@@ -22,4 +22,4 @@ Independent verification recomputed all720 confusion counts from raw measurement
 
 The residual level is nominal90% marginal calibration. **It is not a90% guarantee conditional on acceptance.** A calibrated threshold still needs independent deployment validation. No model-accuracy, complete neural-architecture-search, fresh-device latency or speedup claim is established.
 
-Protocol/input freeze5e47080; runner/checker freezec1e95e6; first results71c45e7. No outcome tuning or cohort replacement. Interactive application and publication are pending.
+Protocol/input freeze5e47080; runner/checker freezec1e95e6; first results71c45e7. No outcome tuning or cohort replacement. The interactive decision desk is published at https://harsh23kashyap.github.io/latency-limit/ with all saved policy comparisons, source-record inspection and export. Publication evidence is maintained in the campaign tracker.
