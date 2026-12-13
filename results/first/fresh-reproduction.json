@@ -1,0 +1,9 @@
+{
+  "state": "all_four_scientific_outputs_byte_equal",
+  "files": {
+    "scores.npz": "dd9064dd6d7eccd167f069b4b31bce3d964db8821078d53fec3edb735d247700",
+    "models.json": "428c13ee62b63d7a37240b31745c35ae4d6f604279d591264791bd86ad00cda7",
+    "records.json": "358060884cceba5b405d239ac1b4afd1bd87322841c6c8f8b1104201b700605e",
+    "terminal.json": "cdf9bc3aa69d35ecbdfa32af769031f24a0070bea830388325ae4133993a7663"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "state": "independently_checked",
+  "policy_cells": 720,
+  "native_numpy_gcn_controls": 192,
+  "gcn_parity_max_abs": 1.3270367271722705e-07,
+  "primary_calibrated_minus_point40_loss": -0.06443956163194443,
+  "paired_device_cluster_95_ci": [
+    -0.12615966796874997,
+    -0.01373291015625
+  ],
+  "device_differences": {
+    "titan_rtx_256": -0.058512369791666664,
+    "gold_6226": -0.037312825520833336,
+    "fpga": -0.0126953125,
+    "pixel2": 0.0194091796875,
+    "raspi4": -0.1033935546875,
+    "eyeriss": -0.19413248697916666
+  },
+  "scope": "released6device benchmark; no new hardware timing or full NASFLAT/HELP reproduction",
+  "arm_averages": {
+    "point20": {
+      "decision_loss": 0.3564181857638889,
+      "accepted": 514.2222222222222,
+      "false_accepts": 60.72222222222222,
+      "false_rejects": 61.361111111111114,
+      "conditional_violation_mean_over_nonempty": 0.1376410427210495,
+      "empty_acceptance_cells": 3,
+      "policy_cells": 144,
+      "conditional_violation_above_10percent_cells": 79
+    },
+    "point40": {
+      "decision_loss": 0.3289930555555556,
+      "accepted": 503.5138888888889,
+      "false_accepts": 54.25694444444444,
+      "false_rejects": 65.60416666666667,
+      "conditional_violation_mean_over_nonempty": 0.13206347534223842,
+      "empty_acceptance_cells": 3,
+      "policy_cells": 144,
+      "conditional_violation_above_10percent_cells": 72
+    },
+    "fixed-margin": {
+      "decision_loss": 0.2448459201388889,
+      "accepted": 406.34722222222223,
+      "false_accepts": 23.70138888888889,
+      "false_rejects": 132.21527777777777,
+      "conditional_violation_mean_over_nonempty": 0.06527282038149004,
+      "empty_acceptance_cells": 6,
+      "policy_cells": 144,
+      "conditional_violation_above_10percent_cells": 33
+    },
+    "calibrated": {
+      "decision_loss": 0.2645534939236111,
+      "accepted": 261.4583333333333,
+      "false_accepts": 2.9166666666666665,
+      "false_rejects": 256.31944444444446,
+      "conditional_violation_mean_over_nonempty": 0.013021477147318402,
+      "empty_acceptance_cells": 30,
+      "policy_cells": 144,
+      "conditional_violation_above_10percent_cells": 3
+    },
+    "reject-all": {
+      "decision_loss": 0.5027940538194444,
+      "accepted": 0.0,
+      "false_accepts": 0.0,
+      "false_rejects": 514.8611111111111,
+      "conditional_violation_mean_over_nonempty": null,
+      "empty_acceptance_cells": 144,
+      "policy_cells": 144,
+      "conditional_violation_above_10percent_cells": 0
+    }
+  },
+  "secondary_rank_correlations": [
+    {
+      "device": "titan_rtx_256",
+      "seed": 0,
+      "unadapted_checkpoint_spearman": 0.9542727853873113
+    },
+    {
+      "device": "titan_rtx_256",
+      "seed": 1,
+      "unadapted_checkpoint_spearman": 0.9586394817073169
+    },
+    {
+      "device": "titan_rtx_256",
+      "seed": 2,
+      "unadapted_checkpoint_spearman": 0.9545027067985122
+    },
+    {
+      "device": "titan_rtx_256",
+      "seed": 3,
+      "unadapted_checkpoint_spearman": 0.9572882393963236
+    },
+    {
+      "device": "titan_rtx_256",
+      "seed": 4,
+      "unadapted_checkpoint_spearman": 0.9604366081646519
+    },
+    {
+      "device": "titan_rtx_256",
+      "seed": 5,
+      "unadapted_checkpoint_spearman": 0.9521915427415765
+    },
+    {
+      "device": "titan_rtx_256",
+      "seed": 6,
+      "unadapted_checkpoint_spearman": 0.9577346488090979
+    },
+    {
+      "device": "titan_rtx_256",
+      "seed": 7,
+      "unadapted_checkpoint_spearman": 0.960562940329733
+    },
+    {
+      "device": "gold_6226",
+      "seed": 0,
+      "unadapted_checkpoint_spearman": 0.9585433020706673
+    },
+    {
+      "device": "gold_6226",
+      "seed": 1,
+      "unadapted_checkpoint_spearman": 0.9616749405443101
+    },
+    {
+      "device": "gold_6226",
+      "seed": 2,
+      "unadapted_checkpoint_spearman": 0.9611789687823513
+    },
+    {
+      "device": "gold_6226",
+      "seed": 3,
+      "unadapted_checkpoint_spearman": 0.9654102554359487
+    },
+    {
+      "device": "gold_6226",
+      "seed": 4,
+      "unadapted_checkpoint_spearman": 0.9667206722516271
+    },
+    {
+      "device": "gold_6226",
+      "seed": 5,
+      "unadapted_checkpoint_spearman": 0.9641424522566339
+    },
+    {
+      "device": "gold_6226",
+      "seed": 6,
+      "unadapted_checkpoint_spearman": 0.9660016830877619
+    },
+    {
+      "device": "gold_6226",
+      "seed": 7,
+      "unadapted_checkpoint_spearman": 0.9633052893212217
+    },
+    {
+      "device": "fpga",
+      "seed": 0,
+      "unadapted_checkpoint_spearman": 0.9747236018329163
+    },
+    {
+      "device": "fpga",
+      "seed": 1,
+      "unadapted_checkpoint_spearman": 0.9800705563333624
+    },
+    {
+      "device": "fpga",
+      "seed": 2,
+      "unadapted_checkpoint_spearman": 0.9788655262516816
+    },
+    {
+      "device": "fpga",
+      "seed": 3,
+      "unadapted_checkpoint_spearman": 0.9792158315112495
+    },
+    {
+      "device": "fpga",
+      "seed": 4,
+      "unadapted_checkpoint_spearman": 0.9798650860566674
+    },
+    {
+      "device": "fpga",
+      "seed": 5,
+      "unadapted_checkpoint_spearman": 0.978686141773768
+    },
+    {
+      "device": "fpga",
+      "seed": 6,
+      "unadapted_checkpoint_spearman": 0.9800811775434949
+    },
+    {
+      "device": "fpga",
+      "seed": 7,
+      "unadapted_checkpoint_spearman": 0.9798093562168368
+    },
+    {
+      "device": "pixel2",
+      "seed": 0,
+      "unadapted_checkpoint_spearman": 0.8883683498238715
+    },
+    {
+      "device": "pixel2",
+      "seed": 1,
+      "unadapted_checkpoint_spearman": 0.914367671848785
+    },
+    {
+      "device": "pixel2",
+      "seed": 2,
+      "unadapted_checkpoint_spearman": 0.9005789303548813
+    },
+    {
+      "device": "pixel2",
+      "seed": 3,
+      "unadapted_checkpoint_spearman": 0.9016917057283234
+    },
+    {
+      "device": "pixel2",
+      "seed": 4,
+      "unadapted_checkpoint_spearman": 0.9121110998277088
+    },
+    {
+      "device": "pixel2",
+      "seed": 5,
+      "unadapted_checkpoint_spearman": 0.9096437290200633
+    },
+    {
+      "device": "pixel2",
+      "seed": 6,
+      "unadapted_checkpoint_spearman": 0.8880093442559589
+    },
+    {
+      "device": "pixel2",
+      "seed": 7,
+      "unadapted_checkpoint_spearman": 0.9110068853200466
+    },
+    {
+      "device": "raspi4",
+      "seed": 0,
+      "unadapted_checkpoint_spearman": 0.8589197057613904
+    },
+    {
+      "device": "raspi4",
+      "seed": 1,
+      "unadapted_checkpoint_spearman": 0.862596693727201
+    },
+    {
+      "device": "raspi4",
+      "seed": 2,
+      "unadapted_checkpoint_spearman": 0.857946543523353
+    },
+    {
+      "device": "raspi4",
+      "seed": 3,
+      "unadapted_checkpoint_spearman": 0.8740640422716544
+    },
+    {
+      "device": "raspi4",
+      "seed": 4,
+      "unadapted_checkpoint_spearman": 0.8840536822294541
+    },
+    {
+      "device": "raspi4",
+      "seed": 5,
+      "unadapted_checkpoint_spearman": 0.8463143954295114
+    },
+    {
+      "device": "raspi4",
+      "seed": 6,
+      "unadapted_checkpoint_spearman": 0.8704862737822758
+    },
+    {
+      "device": "raspi4",
+      "seed": 7,
+      "unadapted_checkpoint_spearman": 0.8539682537908589
+    },
+    {
+      "device": "eyeriss",
+      "seed": 0,
+      "unadapted_checkpoint_spearman": 0.6066007627310075
+    },
+    {
+      "device": "eyeriss",
+      "seed": 1,
+      "unadapted_checkpoint_spearman": 0.6624974720266038
+    },
+    {
+      "device": "eyeriss",
+      "seed": 2,
+      "unadapted_checkpoint_spearman": 0.6812590387337567
+    },
+    {
+      "device": "eyeriss",
+      "seed": 3,
+      "unadapted_checkpoint_spearman": 0.6387460054613416
+    },
+    {
+      "device": "eyeriss",
+      "seed": 4,
+      "unadapted_checkpoint_spearman": 0.641178082359353
+    },
+    {
+      "device": "eyeriss",
+      "seed": 5,
+      "unadapted_checkpoint_spearman": 0.6224407066046178
+    },
+    {
+      "device": "eyeriss",
+      "seed": 6,
+      "unadapted_checkpoint_spearman": 0.6778449667280491
+    },
+    {
+      "device": "eyeriss",
+      "seed": 7,
+      "unadapted_checkpoint_spearman": 0.647643628922894
+    }
+  ],
+  "finding": "Calibrated rule reduces registered decision loss versus equal-budget point40, but a simple fixed margin has lower mean loss. Pixel2 device aggregate worsens. Acceptance falls substantially.",
+  "mean_marginal_bound_coverage": 0.91180419921875
+}
