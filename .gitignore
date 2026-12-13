@@ -1,0 +1,9 @@
+.venv/
+author-code/
+__pycache__/
+sources/*.pdf
+sources/*.png
+sources/paper.txt
+sources/environment-install.log
+inputs/help/
+results/fresh/

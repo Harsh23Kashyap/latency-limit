@@ -1,0 +1,10 @@
+{
+  "PROTOCOL.md": "457d869005c32c0f8dfde13c03ac685a922a478d62d2dfa98873616b4b1f2cfa",
+  "inputs/acquisition.json": "7511f1d97635e1f1956af1484b83ee65791a0b533d53b6e2f1613be476fb278c",
+  "inputs/cohort.json": "55fd51f1f3a9718003422c6394c1e156c12f5ec8aa065813b99098bb18b8a699",
+  "inputs/benchmark.npz": "e75f00be83cc83966340f16f8a2bd15a97f016c2a4ceaccbba5e5f561cf38e32",
+  "sources/help/net.py": "62945282e3c588b651045c9ebbd3148e799df461c65b55a29b181aa27a8a7ba7",
+  "sources/help/utils.py": "2706c07d88df80ea259c99b28f3f894a1ceee0b293c75249b5790f8f6193e298",
+  "sources/help/LICENSE": "3c98229c673fb4c782576aa9da6013416cc906a8a38d0d6daf15807c6361f4f5",
+  "inputs/help/data/nasbench201/checkpoint/help_max_corr.pt": "cc0a53fe938bd2a0ad1700fe78bda0a16b8d8f6adfce1a4811397f874ec18f03"
+}

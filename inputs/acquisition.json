@@ -1,0 +1,62 @@
+{
+  "repository": "https://github.com/HayeonLee/HELP",
+  "revision": "45f70eb92d0d735970a33b608d1544ad3c52f285",
+  "files": {
+    "data/nasbench201/architecture.pt": {
+      "bytes": 10312431,
+      "sha256": "bf8fc6a2c9bb7e5b59de8619d0540f9efc8a6546c888ef2e1886d736f99f469a",
+      "git_blob": "62c8fe16a02a854866e957fafc540da9c05efdcd"
+    },
+    "data/nasbench201/hardware_embedding_index.pt": {
+      "bytes": 431,
+      "sha256": "6ca321dd4af6ca236430c3d9ffd0ed49319335be77dc4fc76ae94b597843f7f6",
+      "git_blob": "0c0aae78518f2cc0c4fbec9be8452ab200f7864a"
+    },
+    "data/nasbench201/checkpoint/help_max_corr.pt": {
+      "bytes": 1050264,
+      "sha256": "cc0a53fe938bd2a0ad1700fe78bda0a16b8d8f6adfce1a4811397f874ec18f03",
+      "git_blob": "eae0d05ae048b138d4dc1eeb01d6a78ca4e7433c"
+    },
+    "data/nasbench201/latency/titan_rtx_256.pt": {
+      "bytes": 141039,
+      "sha256": "cff1fba40b1743d3716cfb74c86ac2463d0682c146f356fa9095ac0d02dfb2a5",
+      "git_blob": "0b4badc811ac8311388ff82697056c021aeada29"
+    },
+    "data/nasbench201/latency/gold_6226.pt": {
+      "bytes": 141039,
+      "sha256": "6a00f63d14f67f8007ec04519f638a90aa6ed5357cf5c0e60c391df37f186c99",
+      "git_blob": "69d2d025deefe20b4d70e17eaee713d985403915"
+    },
+    "data/nasbench201/latency/fpga.pt": {
+      "bytes": 141039,
+      "sha256": "6a0333c1476a3ab039d8c39e5d42ac99efe9e7f3ff521289569013fa84233b28",
+      "git_blob": "fa7825714ebe84da971932c4943429eb4f36ee9b"
+    },
+    "data/nasbench201/latency/pixel2.pt": {
+      "bytes": 31663,
+      "sha256": "051845ddefc2bc138f21e2217f6c7827fe280c78375cbfb4b5bd252a888cb950",
+      "git_blob": "817490dbe8e8d90d78beae817a9273aea8d98e11"
+    },
+    "data/nasbench201/latency/raspi4.pt": {
+      "bytes": 141039,
+      "sha256": "2fae425c50bcaef7aacc5391244cd0af98bfc7fba689a8741e461cb18192f57c",
+      "git_blob": "246260886d71b50a57eb6f537e2af82eadc314a1"
+    },
+    "data/nasbench201/latency/eyeriss.pt": {
+      "bytes": 141039,
+      "sha256": "6f1dd2f8c0442289a09ab78e63e49bde96489f6d455cc33d5fa5aed37edb5d03",
+      "git_blob": "85183e432a0fb3330e10cbbba943490063718320"
+    },
+    "utils.py": {
+      "bytes": 8044,
+      "sha256": "2706c07d88df80ea259c99b28f3f894a1ceee0b293c75249b5790f8f6193e298",
+      "git_blob": "e1088df44e76ff4e5ce43a92bf483ea5b4e3ac70"
+    },
+    "parser.py": {
+      "bytes": 4941,
+      "sha256": "f9dba9e130eccbe57150757e225cb48b9351b040941937a435184ea5f8abff10",
+      "git_blob": "67a45636b3d0c849c7b8babb015e16772ce5b198"
+    }
+  },
+  "state": "acquired_unscored"
+}

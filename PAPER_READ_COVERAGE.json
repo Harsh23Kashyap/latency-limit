@@ -1,0 +1,37 @@
+{
+  "pages": 25,
+  "layout_lines": 1602,
+  "read_intervals": [
+    [
+      1,
+      240
+    ],
+    [
+      241,
+      510
+    ],
+    [
+      511,
+      800
+    ],
+    [
+      801,
+      1070
+    ],
+    [
+      1071,
+      1340
+    ],
+    [
+      1341,
+      1602
+    ]
+  ],
+  "visual_pages": [
+    9
+  ],
+  "paper": "2403.02446v1",
+  "independent_full_reproduction": false,
+  "upstream_commit": "82924343a2a95e1f2607047087bbc09fdcca8be4",
+  "artifact_scope": "README, environment, scoped loader/sampler/search sections; not whole tree"
+}
